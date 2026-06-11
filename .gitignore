@@ -1,0 +1,12 @@
+```gitignore
+node_modules/
+.env
+.vscode/
+coverage/
+dist/
+build/
+uploads/
+*.log
+.DS_Store
+Thumbs.db
+```
